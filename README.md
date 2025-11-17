@@ -1,0 +1,2 @@
+# js-hindii-youtube
+A code repo for javascript series at chaiaurcode youtube channel
